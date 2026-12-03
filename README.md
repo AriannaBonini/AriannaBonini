@@ -36,6 +36,7 @@ attraverso nuove esperienze e sfide professionali.
   <img src="https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-000000?style=flat&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Assembly_MIPS-000000?style=flat&logoColor=white" />
 </p>
 
 ### STRUMENTI DI SVILUPPO
@@ -48,6 +49,7 @@ attraverso nuove esperienze e sfide professionali.
   <img src="https://img.shields.io/badge/MySQL_Workbench-000000?style=flat&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Scene_Builder-000000?style=flat&logoColor=white" />
   <img src="https://img.shields.io/badge/Maven-000000?style=flat&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/QtSpim-000000?style=flat&logoColor=white" />
 </p>
 
 ### PROGETTAZIONE E MODELLAZIONE
