@@ -77,8 +77,8 @@ previsioni meteorologiche nel processo di selezione.
 
 In base alle preferenze dell'utente e alle condizioni
 meteo previste, individua i ristoranti con ambienti
-compatibili, considerando disponibilità di spazi interni,
-esterni, esterni coperti e sistemi di climatizzazione o riscaldamento.
+compatibili, considerando la disponibilità di spazi interni ed esterni,
+coperti o dotati di sistemi di climatizzazione e riscaldamento.
 
 **Tecnologie e strumenti:**
 
@@ -105,7 +105,7 @@ Il sistema supporta le attività dei diversi reparti
 aziendali: dalla gestione delle riparazioni da parte
 dei tecnici, al calcolo del costo degli interventi in
 base ai componenti utilizzati e all'aggiornamento dello
-stato dei dispositivi, fino al monitoraggio delle scorte
+stato delle riparazioni, fino al monitoraggio delle scorte
 e al riordino dei componenti necessari.
 
 **Tecnologie e strumenti:**
@@ -125,6 +125,8 @@ e al riordino dei componenti necessari.
 ### 04.1 / LAUREA MAGISTRALE
 
 **Ingegneria Informatica — Indirizzo Cybersecurity**
+
+Università degli Studi di Roma Tor Vergata
 
 *In corso*
 
