@@ -110,9 +110,9 @@ e al riordino dei componenti necessari.
 **Tecnologie e strumenti:**
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-FFFFFF?style=flat-square&label=SQL&labelColor=FFFFFF&color=FFFFFF" />
-  <img src="https://img.shields.io/badge/MySQL_Workbench-FFFFFF?style=flat-square&label=MySQL%20Workbench&labelColor=FFFFFF&color=FFFFFF" />
-  <img src="https://img.shields.io/badge/UMLetino-FFFFFF?style=flat-square&label=UMLetino&labelColor=FFFFFF&color=FFFFFF" />
+  <img src="https://img.shields.io/badge/SQL-FFFFFF?style=flat&label=SQL&labelColor=FFFFFF&color=FFFFFF" />
+  <img src="https://img.shields.io/badge/MySQL_Workbench-FFFFFF?style=flat&label=MySQL%20Workbench&labelColor=FFFFFF&color=FFFFFF" />
+  <img src="https://img.shields.io/badge/UMLetino-FFFFFF?style=flat&label=UMLetino&labelColor=FFFFFF&color=FFFFFF" />
 </p>
 
 [Visualizza il progetto](https://github.com/AriannaBonini/FixIT.git)
