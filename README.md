@@ -5,7 +5,7 @@
 
 ### INGEGNERE INFORMATICO
 
-*Informatica · Sviluppo software · Tecnologia*
+* Sviluppo software · Basi di dati · Cybersecurity *
 
 </div>
 
