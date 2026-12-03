@@ -67,13 +67,13 @@ attraverso nuove esperienze e sfide professionali.
 
 Progetti realizzati durante il mio percorso accademico,
 attraverso i quali ho applicato le conoscenze acquisite
-e sviluppato nuove competenze in ambito informatico.
+e sviluppato competenze pratiche.
 
 #### 03.1.1 / MeteoGusto
 
 Applicazione sviluppata in **Java** per la ricerca e
-la prenotazione di ristoranti, che integra le previsioni
-meteorologiche nella selezione delle strutture.
+la prenotazione di ristoranti, con integrazione delle
+previsioni meteorologiche nel processo di selezione.
 
 In base alle preferenze dell'utente e alle condizioni
 meteo previste, individua i ristoranti con ambienti
