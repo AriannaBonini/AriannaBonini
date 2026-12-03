@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # ARIANNA BONINI
 
 ### INGEGNERE INFORMATICO
 
-* Sviluppo software · Basi di dati · Cybersecurity *
+*Sviluppo software · Basi di dati · Cybersecurity*
 
 </div>
 
