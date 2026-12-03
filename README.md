@@ -81,7 +81,16 @@ meteo previste, individua i ristoranti con ambienti
 compatibili, considerando disponibilità di spazi interni,
 esterni, esterni coperti e sistemi di climatizzazione o riscaldamento.
 
-**Tecnologie e strumenti:** Java · IntelliJ IDEA · SonarQube Cloud · StarUML · Figma · Scene Builder · GitHub · Maven
+**Tecnologie e strumenti:**
+
+<img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white" />
+<img src="https://img.shields.io/badge/SonarQube_Cloud-000000?style=flat&logo=sonarqube&logoColor=white" />
+<img src="https://img.shields.io/badge/StarUML-000000?style=flat&logoColor=white" />
+<img src="https://img.shields.io/badge/Figma-000000?style=flat&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/Scene_Builder-000000?style=flat&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Maven-000000?style=flat&logo=apachemaven&logoColor=white" />
 
 [Visualizza il progetto](https://github.com/AriannaBonini/MeteoGusto)
 
@@ -98,7 +107,11 @@ base ai componenti utilizzati e all'aggiornamento dello
 stato dei dispositivi, fino al monitoraggio delle scorte
 e al riordino dei componenti necessari.
 
-**Tecnologie e strumenti:** SQL · MySQL Workbench · UMLetino
+**Tecnologie e strumenti:**
+
+<img src="https://img.shields.io/badge/SQL-000000?style=flat&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL_Workbench-000000?style=flat&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/UMLetino-000000?style=flat&logoColor=white" />
 
 [Visualizza il progetto](https://github.com/AriannaBonini/FixIT.git)
 
