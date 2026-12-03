@@ -124,9 +124,9 @@ I.I.S.S. Giorgio Ambrosoli
 
 ## 05 / CONTATTI
 
-**Email:** [INSERISCI EMAIL](mailto:ariannabonini98@gmail.com)
+**Email:** (mailto:ariannabonini98@gmail.com)
 
-**LinkedIn:** [Profilo LinkedIn](https://www.linkedin.com/in/arianna-bonini-b5b10935a/)
+**LinkedIn:** (https://www.linkedin.com/in/arianna-bonini-b5b10935a/)
 
 
 
