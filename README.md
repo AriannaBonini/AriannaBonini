@@ -83,14 +83,14 @@ esterni, esterni coperti e sistemi di climatizzazione o riscaldamento.
 
 **Tecnologie e strumenti:**
 
-<img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white" />
-<img src="https://img.shields.io/badge/SonarQube_Cloud-000000?style=flat&logo=sonarqube&logoColor=white" />
-<img src="https://img.shields.io/badge/StarUML-000000?style=flat&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-000000?style=flat&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Scene_Builder-000000?style=flat&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Maven-000000?style=flat&logo=apachemaven&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=Java" />
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=IntelliJ%20IDEA" />
+<img src="https://img.shields.io/badge/SonarQube_Cloud-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=SonarQube%20Cloud" />
+<img src="https://img.shields.io/badge/StarUML-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=StarUML" />
+<img src="https://img.shields.io/badge/Figma-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=Figma" />
+<img src="https://img.shields.io/badge/Scene_Builder-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=Scene%20Builder" />
+<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=GitHub" />
+<img src="https://img.shields.io/badge/Maven-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=Maven" />
 
 [Visualizza il progetto](https://github.com/AriannaBonini/MeteoGusto)
 
@@ -109,9 +109,9 @@ e al riordino dei componenti necessari.
 
 **Tecnologie e strumenti:**
 
-<img src="https://img.shields.io/badge/SQL-000000?style=flat&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL_Workbench-000000?style=flat&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/UMLetino-000000?style=flat&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=SQL" />
+<img src="https://img.shields.io/badge/MySQL_Workbench-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=MySQL%20Workbench" />
+<img src="https://img.shields.io/badge/UMLetino-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=000000&label=UMLetino" />
 
 [Visualizza il progetto](https://github.com/AriannaBonini/FixIT.git)
 
