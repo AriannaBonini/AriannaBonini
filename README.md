@@ -30,31 +30,35 @@ attraverso nuove esperienze e sfide professionali.
 
 ## 02 / TECNOLOGIE
 
-*Linguaggi di programmazione, strumenti di sviluppo e progettazione.*
-
 ### LINGUAGGI DI PROGRAMMAZIONE
 
-<img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-000000?style=flat&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white" />
+</p>
 
 ### STRUMENTI DI SVILUPPO
 
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white" />
-<img src="https://img.shields.io/badge/SonarQube_Cloud-000000?style=flat&logo=sonarqube&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL_Workbench-000000?style=flat&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Scene_Builder-000000?style=flat&logoColor=white" />
-<img src="https://img.shields.io/badge/Maven-000000?style=flat&logo=apachemaven&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white" />
+  <img src="https://img.shields.io/badge/SonarQube_Cloud-000000?style=flat&logo=sonarqube&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL_Workbench-000000?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scene_Builder-000000?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-000000?style=flat&logo=apachemaven&logoColor=white" />
+</p>
 
 ### PROGETTAZIONE E MODELLAZIONE
 
-<img src="https://img.shields.io/badge/draw.io-000000?style=flat&logo=diagramsdotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/UMLetino-000000?style=flat&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-000000?style=flat&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/StarUML-000000?style=flat&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/draw.io-000000?style=flat&logo=diagramsdotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/UMLetino-000000?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-000000?style=flat&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/StarUML-000000?style=flat&logoColor=white" />
+</p>
 
 ---
 
