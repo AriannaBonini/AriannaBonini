@@ -142,6 +142,8 @@ Università degli Studi di Roma Tor Vergata
 
 I.I.S.S. Giorgio Ambrosoli
 
+*Luglio 2017*
+
 ---
 
 ## 05 / CONTATTI
