@@ -134,6 +134,8 @@ Università degli Studi di Roma Tor Vergata
 
 Università degli Studi di Roma Tor Vergata
 
+*Maggio 2026*
+
 ### 04.3 / DIPLOMA
 
 **Diploma di Istruzione Secondaria Superiore in Amministrazione, Finanza e Marketing – Articolazione Sistemi Informativi Aziendali (SIA)**
