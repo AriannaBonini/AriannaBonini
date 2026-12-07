@@ -33,7 +33,6 @@ desidero costruire la mia carriera professionale**.
   <img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-000000?style=flat&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white" />
 </p>
 
 ### STRUMENTI DI SVILUPPO
