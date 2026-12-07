@@ -12,18 +12,16 @@
 
 ## 01 / CHI SONO
 
-Sono laureata in **Ingegneria Informatica (L-08)** presso
-l'**Università degli Studi di Roma Tor Vergata** e attualmente
-frequento la laurea magistrale con indirizzo in **Cybersecurity**.
+Laureata in **Ingegneria Informatica** presso 
+l’**Università degli Studi di Roma Tor Vergata** e attualmente iscritta
+alla magistrale in **Cybersecurity**. 
 
-Il mio percorso accademico mi ha permesso di acquisire
-competenze in ambito informatico, approfondendo diversi
-aspetti dello sviluppo software e della progettazione
-e gestione delle basi di dati.
+Ho sviluppato basi in sviluppo software, database, sistemi e reti attraverso
+studio e progetti universitari, affiancando al percorso accademico esperienze lavorative che hanno rafforzato
+spirito pratico, adattabilità e lavoro in team. 
 
-Sono particolarmente interessata alla **sicurezza informatica**
-e motivata ad ampliare le mie conoscenze e competenze
-attraverso nuove esperienze e sfide professionali.
+**Nutro un forte interesse per la sicurezza informatica, ambito in cui
+desidero costruire la mia carriera professionale**.
 
 ---
 
@@ -36,7 +34,6 @@ attraverso nuove esperienze e sfide professionali.
   <img src="https://img.shields.io/badge/C-000000?style=flat&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-000000?style=flat&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Assembly_MIPS-000000?style=flat&logoColor=white" />
 </p>
 
 ### STRUMENTI DI SVILUPPO
@@ -49,7 +46,6 @@ attraverso nuove esperienze e sfide professionali.
   <img src="https://img.shields.io/badge/MySQL_Workbench-000000?style=flat&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Scene_Builder-000000?style=flat&logoColor=white" />
   <img src="https://img.shields.io/badge/Maven-000000?style=flat&logo=apachemaven&logoColor=white" />
-  <img src="https://img.shields.io/badge/QtSpim-000000?style=flat&logoColor=white" />
 </p>
 
 ### PROGETTAZIONE E MODELLAZIONE
